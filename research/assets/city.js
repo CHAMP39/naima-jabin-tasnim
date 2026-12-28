@@ -9,7 +9,7 @@ let p=time==='night'?1:0, raf=0;
 const buttons=[...document.querySelectorAll('.time button')], nums=[...document.querySelectorAll('[data-zone]')];
 const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
 const rampAt=(ramp,t)=>{const x=Math.min(.9999,Math.max(0,t))*(ramp.length-1),i=x|0;return mix(ramp[i],ramp[i+1],x-i)};
-const DAY=[[240,158,0],[236,120,14],[222,62,34],[179,18,60],[116,12,62],[62,8,52]];
+const DAY=[[214,160,186],[226,122,132],[214,66,74],[176,22,64],[116,12,62],[62,8,52]];
 const NIGHT=[[92,78,168],[196,140,190],[255,166,128],[255,190,140],[255,214,170],[255,235,214]];
 let cells=null, cv, cx;
 if(H&&box){
