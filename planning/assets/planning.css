@@ -4,7 +4,7 @@
 :root{--ink:#10302c;--soft:#48625e;--line:#cfdad7;--homes:#ffd23f;--roads:#ff7d5c;--water:#62c08a;--region:#6db3ee;--river:#b9e3f5;--link:#0a5c46;color-scheme:light}
 .c-homes{--c:var(--homes)}.c-roads{--c:var(--roads)}.c-water{--c:var(--water)}.c-region{--c:var(--region)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:400 1.125rem/1.55 Sofia,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2.5px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
